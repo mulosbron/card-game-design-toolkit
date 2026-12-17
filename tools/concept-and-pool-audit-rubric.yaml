@@ -1,0 +1,47 @@
+version: "1.0"
+name: "Deckbuilder & Card Game Audit Rubric"
+
+concept_gates:
+  - id: core_gimmick
+    question: "Does the game remain structurally distinct from clones when its theme and visuals are stripped away?"
+    blocker: true
+  - id: interesting_decision
+    question: "Does the core action create a mandatory dilemma or opportunity cost?"
+    blocker: true
+  - id: structural_impact
+    question: "Does the proposed rule strengthen the connection between long-term deckbuilding and turn-by-turn piloting?"
+    blocker: true
+  - id: two_attempt_hack_rule
+    question: "If the mechanic did not come together after two attempts from scratch, did you move to hacking/modding a proven pattern?"
+    blocker: false
+
+card_pool_targets:
+  rarity_synergy_map:
+    Common: "Soft"
+    Uncommon: "Flex"
+    Rare: "Hard"
+  max_hard_synergy_share: 0.30
+  min_soft_synergy_share: 0.45
+  min_mechanical_or_hybrid_share: 0.65
+  max_words_per_card: 22
+  required_timescales:
+    - "Per-Turn"
+    - "Per-Combat"
+    - "Per-Run"
+  max_power_without_setup:
+    power_rating_gte: 4
+    min_setup_cost: 2
+
+roguelike_pacing_targets:
+  combat_ratio_range: [0.75, 0.85]
+  special_rooms_per_floor: [2, 6]
+  min_prep_fights_before_elite: 3
+  starter_rotations_target: 2.0
+  max_starting_stat_variance_pct: 20
+
+card_ui_golden_rules:
+  - "Critical cost/type information in the top-left corner (fanning overlap test)"
+  - "Clear top-to-bottom visual hierarchy"
+  - "Readable font at viewing distance + concise, trimmed text"
+  - "Repeated phrases converted into standard icons"
+  - "Art remains a focal point without compromising function + color-blind accessibility + rules stay on the card"

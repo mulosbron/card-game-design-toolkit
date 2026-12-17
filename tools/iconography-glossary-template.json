@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "design_rules": [
+    "Convert mechanics repeated across multiple cards into a single standard icon (Golden Rule 4).",
+    "Give each icon a distinct geometric silhouette for color-blind accessibility (Silver Rule).",
+    "Show reminder_text on Common/Starter cards; hide it on Rare cards to make room for new mechanics."
+  ],
+  "icons": [
+    {
+      "token": "[DMG]",
+      "phrase_patterns": ["Deal X damage"],
+      "shape_silhouette": "crossed_sword",
+      "color_hex": "#C0392B",
+      "reminder_text": "Reduce the target's health by X."
+    },
+    {
+      "token": "[BLK]",
+      "phrase_patterns": ["Gain X block"],
+      "shape_silhouette": "kite_shield",
+      "color_hex": "#2980B9",
+      "reminder_text": "Absorb X incoming damage until the next turn."
+    },
+    {
+      "token": "[DRW]",
+      "phrase_patterns": ["Draw X card", "Draw X cards"],
+      "shape_silhouette": "stacked_cards",
+      "color_hex": "#8E44AD",
+      "reminder_text": "Put X cards from your draw pile into your hand."
+    },
+    {
+      "token": "[BRN]",
+      "phrase_patterns": ["Apply X Burn", "Apply X Burn"],
+      "shape_silhouette": "flame",
+      "color_hex": "#D35400",
+      "reminder_text": "At the end of the turn, the target takes X damage and Burn decreases by 1."
+    },
+    {
+      "token": "[NRG]",
+      "phrase_patterns": ["Gain X energy"],
+      "shape_silhouette": "lightning_bolt",
+      "color_hex": "#F39C12",
+      "reminder_text": "Gain X additional energy to play cards this turn."
+    }
+  ]
+}
