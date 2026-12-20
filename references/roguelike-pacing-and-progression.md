@@ -1,8 +1,8 @@
-# 05 — Roguelike Pacing, Progression Curve, and Encounter Design
+# Roguelike Pacing, Progression Curve, and Encounter Design
 
 This reference defines roguelike/roguelite meta-progression architecture, risk/reward psychology, controlled randomness, room pacing, and a healthy difficulty curve.
 
-## 1. Roguelike vs. Roguelite and Pre-Run Customization
+## Roguelike vs. Roguelite and Pre-Run Customization
 
 - **Accessibility distinction:** *Roguelites* with permanent stat upgrades (*Hades*) compensate for unlucky runs and appeal to a broader audience; pure *roguelikes* that only unlock new item pools (*Enter the Gungeon*) rely entirely on player mastery.
 - **Build order:** Establish the core gameplay first, then layer the roguelike systems on top. If the item pool is rich enough, emergent combinations will arise naturally.
@@ -11,7 +11,7 @@ This reference defines roguelike/roguelite meta-progression architecture, risk/r
 - **Power cap failure:** In *Signs of the Sojourner*, the deck reaches its power cap in the first third of the game, making the remaining decisions meaningless.
 - **Anti-pattern: excessive progression gating:** Gradual unlocks can support 10–30 hours of discovery, but locking core playstyles, starting companions, or essential add-ons behind highly specific or luck-based tasks discourages players.
 
-## 2. Risk/Reward Psychology, 80/20 Pacing, and Controlled Randomness
+## Risk/Reward Psychology, 80/20 Pacing, and Controlled Randomness
 
 - **Fair-death psychology:** Cursed items (*Wizard of Legend*'s *Double Trouble*: deal 2x damage, take 2x damage) offer a power fantasy; because the player chose the risk, a resulting death does not feel unfair. Other patterns include entering an elite fight (*Slay the Spire*), carrying a disadvantageous item to a shop to trade it (*Blazing Beaks*), paying health instead of money (*Revita*), and investing in an item that may synergize later (*Isaac*).
 - **Critical balancing rule:** Players who avoid every risk should not be able to gain enough power to finish the run.
@@ -21,7 +21,7 @@ This reference defines roguelike/roguelite meta-progression architecture, risk/r
   2. *Lossless/convertible RNG (*Astrea*):* Even weak or harmful die faces have tactical uses.
   3. *Manipulable target RNG:* Before playing a card that hits a random target or grants energy on a kill, clear other enemies or lower their health to tilt the odds in your favor (*Sword Boomerang*, *Excavation Eruption*).
 
-## 3. Bounded Starting RNG, Difficulty Curve, and Counter-Bosses
+## Bounded Starting RNG, Difficulty Curve, and Counter-Bosses
 
 - **Trap of unlimited starting RNG (*Wildfrost*):** Generating the essential main character's stats across an excessively wide random range, while providing too few preparation fights before a difficult encounter, makes early bad luck impossible to recover from. **Solution:** Bound the RNG range and require a minimum number of preparation fights.
 - **Difficulty roller coaster vs. recovery buffer:** Jumping from trivial fights to an enemy with no counterplay can kill a run. In a healthy curve (*Slay the Spire*), an unfavorable enemy should not end the run outright; it should encourage the player to skip an upgrade and restore health, leaving a recovery window.
@@ -33,14 +33,14 @@ This reference defines roguelike/roguelite meta-progression architecture, risk/r
 - **Mechanically distinct classes:** Differentiate classes and leader powers through their core logic, not just their card pools (*Ratropolis*: economy-focused merchant vs. army-focused general; *Slay the Spire*: Orb/Stance/Shiv-Poison).
 - **Global artifacts vs. niche charms:** Global artifacts benefit most decks. If unit attachments are too niche, they become dead rewards that effectively weaken the equipped unit when no valid target exists; set a minimum-value requirement.
 
-## 4. Procedural Floors, Room Pacing, and Enemy Encounters
+## Procedural Floors, Room Pacing, and Enemy Encounters
 
 - **Three floor architectures:** One fixed arena (*Brotato*), rooms drawn from a prepared library (*Enter the Gungeon*, *Peglin*), or small chunks/fragments assembled to hide repetition (*Dead Cells*).
 - **Fast room pacing:** Use short, quickly cleared rooms for frequent small rewards, with occasional large challenge rooms (*Isaac*). Rooms should have simple cover/traps that builds use differently, not complex puzzles.
 - **Simple enemy combinations and the “punching bag” principle:** Enemies with individually simple, readable move patterns (*Gungeon*'s *Shroomer*) create fair chaos when combined in one room. Even on the final floors, include weak **punching-bag enemies** that let players test a newly assembled build and enjoy its power fantasy.
 - **Special and secret rooms:** Include **2 to 6** special rooms per floor (shop, luck, event) as consistency anchors. In an economy where everything has a cost, secret rooms are relief points that reward attentive players without risk or payment.
 
-## 5. Live Service and Format Variety (Hearthstone DON'T)
+## Live Service and Format Variety (Hearthstone DON'T)
 
 - Once a game grows, staying confined to one standard mode can drive players away through fatigue. Offer alternative modes that preserve the core feel (*Wild*, *Battlegrounds*, *Duels*).
 - Conversely, investing too heavily in side modes that do not match the core audience's expectations and rely on heavy monetization (*Mercenaries*) creates substantial sunk cost.

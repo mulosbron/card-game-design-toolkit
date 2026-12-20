@@ -1,8 +1,8 @@
-# 06 — Card UI/UX, Readability, Balatro Game Feel, and Micro-VFX
+# Card UI/UX, Readability, Balatro Game Feel, and Micro-VFX
 
 This reference covers the gold and silver rules of card layout and text design, biome color coding, Balatro-feel architecture for Unity/2D card engines, and low-budget micro-VFX recipes.
 
-## 1. Five Golden Rules of Card Design and Silver Rules
+## Five Golden Rules of Card Design and Silver Rules
 
 1. **Golden Rule 1 — Never Hide Critical Information (Hand/Table Overlap Test):**
    - When cards fan out in a hand, **the top-left corner stays visible and the top-right corner gets covered**. Put critical comparison data (such as cost) in the top-left (*Magic* gets away with a top-right cost only because of legacy convention).
@@ -22,14 +22,14 @@ This reference covers the gold and silver rules of card layout and text design, 
   - Use a high-contrast background behind text and a readable font.
   - **Keep the rules on the card:** Fit a special rule that affects only a few cards on the card itself, or remove those cards.
 
-## 2. Reducing Cognitive Load, Keywords, and Atmosphere
+## Reducing Cognitive Load, Keywords, and Atmosphere
 
 - **Flavor shorthand (visual storytelling):** Connect complex rules text to a short story and illustration (*Magic*'s *Alpine Houndmaster*: instead of eight lines of rules, use the story “the dog trainer finds dogs in the deck and gets stronger when attacking with them,” and show those two dogs directly in the art).
 - **Keywords grounded in real-world analogies (Magic DO):** Choose instantly intuitive terms such as *Flying*, *First Strike*, and *Trample*; avoid abstract terms such as *Energy*. Keep reminder text on low-rarity/new-player cards, then remove it at high rarity to make room for new mechanics.
 - **Biome color coding:** Turn-based deckbuilder players may look at the same screen for minutes, so floors and biomes need clearly distinct palettes (*Peglin* succeeds; *Astrea* has high-quality art, but similar biome colors weaken the sense of adventure).
 - **Story-driven tutorial and digital polish (Hearthstone DO):** Effects that make rules feel dramatic (*Jaraxxus*) are a core design tool. A tutorial should be as enjoyable as a real match and introduce characters rather than recite dry rules.
 
-## 3. Balatro-Feel 2D/UI Card Engine Architecture
+## Balatro-Feel 2D/UI Card Engine Architecture
 
 Reference repository: `https://github.com/mixandjam/balatro-feel` (Unity + DOTween)
 
@@ -54,7 +54,7 @@ Reference repository: `https://github.com/mixandjam/balatro-feel` (Unity + DOTwe
 7. **Atmospheric finishing touches:**
    - A moving background shader distorted with `Noise + Twirl`, subtle camera sway using Cinemachine noise, and a post-processing + CRT scanline layer on top.
 
-## 4. Low-Budget Micro-VFX Recipes (60 FPS Reference)
+## Low-Budget Micro-VFX Recipes (60 FPS Reference)
 
 - **Damage feedback (*UnderMine*):** The character sprite flashes white for **1 frame** + the screen edges glow red for **2 frames**.
 - **Melee hit feel (*Enter the Gungeon* — *Casey*):** The weapon extends for **1 frame**; a bright white circle stays fixed at the contact point for **5 frames**, then breaks apart and disperses over the next **4 frames**.

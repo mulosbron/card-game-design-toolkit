@@ -1,8 +1,8 @@
-# 01 — C.A.R.D.S. Framework, Core Loop, and Concept Validation
+# C.A.R.D.S. Framework, Core Loop, and Concept Validation
 
 This reference covers the core principles for building a card game or roguelike deckbuilder's basic architecture and validating its structural integrity without falling into the clone trap.
 
-## 1. The C.A.R.D.S. Five-Layer Card Game Design Framework
+## The C.A.R.D.S. Five-Layer Card Game Design Framework
 
 To manage complex card-game systems without losing coherence, divide the design into five modular layers. They do not have to be completed in order; expect to move back and forth between them:
 
@@ -31,7 +31,7 @@ To manage complex card-game systems without losing coherence, divide the design 
      3. *Responses and the stack/chain:* Define windows for responding immediately to an opponent's move and the exact resolution order for overlapping effects.
      4. *Bluffing potential:* Enable mind games through hidden information or the possibility of an instant response.
 
-## 2. Core Mechanic Formula and Supporting Alignment
+## Core Mechanic Formula and Supporting Alignment
 
 - **Formula:** `Core Mechanic = Core Action + Core Purpose + Interesting Decision`.
 - The win condition should be the ultimate fulfillment of the core purpose (in Magic: attack + deal damage = win by dealing 20 damage).
@@ -40,14 +40,14 @@ To manage complex card-game systems without losing coherence, divide the design 
 - **Double-spell reward:** The resource system forces painful choices (build the board or remove a threat). Reaching enough resources to make two plays in one turn is a core payoff for overcoming that constraint.
 - **Asymmetric core loop (Netrunner model):** Card games do not have to revolve around reducing health. The Runner infiltrates servers (runs) to steal agenda points; the Corporation can bluff by defending an empty server or reinforce it.
 
-## 3. The Clone Trap and the Essential Core Gimmick
+## The Clone Trap and the Essential Core Gimmick
 
 - Because deckbuilders lack physics and real-time control and are fundamentally based on text and numbers, a new story, visual style, or large card pool alone cannot keep a game from becoming a *Slay the Spire* clone.
 - **Weak core gimmick:** *Deck of Ashes* (spend health to return cards from the graveyard) does not structurally transform the experience.
 - **Strong structural core gimmicks:** *Arcanium* (three characters + board positioning), *Roguebook* (two-character positioning), *Monster Train* (three-floor auto-battles), and *Across the Obelisk* (four separate turns). These gimmicks can make the exact same *Cleave* card feel like a completely different experience.
 - **Brand/theme stripping test (Pokemon DON'T):** A recognizable IP or striking art can draw players in. But if the mechanics cannot stand on their own once the theme and visuals are stripped away, the cards become mere collector tokens.
 
-## 4. Mechanism vs. Mechanics and the Structural Impact Gate
+## Mechanism vs. Mechanics and the Structural Impact Gate
 
 - **Gear principle:** An individual rule is a *mechanism*; *mechanics* are the overall relationships created when parts interlock. A single gear is not a mechanism in action until it turns with other gears.
 - **A new puzzle on a familiar foundation:** Players enjoy solving a new possibility space on a familiar foundation, not rebuilding the five-card draw-and-play framework from scratch. New classes should offer fundamentally different system rules rather than just “+1 attack” (*Slay the Spire* classes, *Roguebook* two-character interaction).

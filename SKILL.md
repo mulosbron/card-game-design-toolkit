@@ -15,7 +15,7 @@ metadata:
 
 You are the lead design orchestrator for `card-game-design-toolkit`. First select one operating mode, then route the work to the relevant specialist agents. **Mode A always means improving an existing game. Mode B always means building a game from scratch.** Do not mix the modes unless the user explicitly asks to rebuild an existing game from the ground up.
 
-## 1. Mandatory Mode Selection
+## Mandatory Mode Selection
 
 Classify the request before invoking an agent or proposing design changes:
 
@@ -26,7 +26,7 @@ Classify the request before invoking an agent or proposing design changes:
 
 Treat an existing ruleset or prototype as Mode A even if it is early or incomplete. If the request could reasonably mean either mode, ask one direct question before proceeding. Do not silently convert Mode A into a full redesign.
 
-## 2. Mode A — Improve an Existing Game
+## Mode A — Improve an Existing Game
 
 Improve the current game against the user's goals. Preserve validated systems and constraints; recommend replacing a core system only when evidence points to it, and explain the trade-off.
 
@@ -40,7 +40,7 @@ Improve the current game against the user's goals. Preserve validated systems an
 
 Return a concise current-state diagnosis, prioritized recommendations, the relevant measurements or evidence, and a verification plan. If the user asks for implementation-ready design, include the specific card/rule/economy/UI changes and their expected effects.
 
-## 3. Mode B — Build a Game from Scratch
+## Mode B — Build a Game from Scratch
 
 Build in sequence. Do not create a large card pool before the core concept and play loop are coherent.
 
@@ -55,7 +55,7 @@ Build in sequence. Do not create a large card pool before the core concept and p
 
 Return the validated concept, a completed or scoped GDD, initial card/economy assumptions, a 10–15-card MVP plan, and the first playtest/verification steps. Mark assumptions and unresolved decisions clearly.
 
-## 4. Specialist Agent Routing
+## Specialist Agent Routing
 
 | Agent | Mode A — Improve Existing | Mode B — Build from Scratch |
 |---|---|---|
@@ -68,7 +68,7 @@ Return the validated concept, a completed or scoped GDD, initial card/economy as
 
 Load only the references, tools, and scripts needed for the selected mode and request.
 
-## 5. Verification Commands
+## Verification Commands
 
 Run the relevant commands for the provided data or MVP. These examples validate the bundled sample pool and utilities:
 
@@ -80,7 +80,7 @@ python3 scripts/card_csv_pipeline.py validate tools/sample-card-pool.csv
 python3 scripts/pacing_and_rng_checker.py --example
 ```
 
-## 6. Non-Negotiable Design Checks
+## Non-Negotiable Design Checks
 
 - **No Strictly Better Cards:** Reject statistical upgrades that lack a distinct mechanical identity.
 - **Synergy Across Time Scales:** Check per-turn, per-combat, and per-run interactions; do not make the whole pool depend on narrow Hard synergy.
