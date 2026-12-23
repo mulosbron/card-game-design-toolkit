@@ -1,6 +1,6 @@
 ---
 name: card-game-design-toolkit
-description: "Use when designing a new card game or improving an existing deckbuilder, roguelike, trading-card, or pool-builder game. Select Mode A for an existing game and Mode B to build from scratch; covers concepts, C.A.R.D.S. architecture, card pools, economy, balance, playtesting, UI/UX, and data-driven prototyping."
+description: "Use when designing a new card game or improving an existing deckbuilder, roguelike, trading-card, or pool-builder game. Select Mode A for an existing game and Mode B to build from scratch; covers concepts, C.A.R.D.S. architecture, card pools, economy, balance, playtesting, UI/UX, data-driven prototyping, and Godot 4 card battle implementation."
 metadata:
   category: game-design
   triggers:
@@ -9,6 +9,7 @@ metadata:
     - card pool balance
     - roguelike card game
     - card game playtesting
+    - godot card game
 ---
 
 # Card Game Design Toolkit: Two-Mode Orchestrator
@@ -68,6 +69,10 @@ Return the validated concept, a completed or scoped GDD, initial card/economy as
 
 Load only the references, tools, and scripts needed for the selected mode and request.
 
+## Godot 4 Implementation
+
+When the user is building or fixing the game in Godot 4, read `references/godot-card-battle-implementation.md`. It covers card data, battle piles, input, hand layout, turn flow, and engine traps. Start from `tools/godot-battle-deck.gd` for draw, discard, and exhaust piles, and run `tools/godot-battle-deck-test.gd` after changing it. In Mode A, fit these patterns to the project's existing structure; do not rewrite working code to match them.
+
 ## Verification Commands
 
 Run the relevant commands for the provided data or MVP. These examples validate the bundled sample pool and utilities:
@@ -78,6 +83,12 @@ python3 scripts/deck_churn_sim.py --deck-size 12 --hand-size 5 --target-copies 2
 python3 scripts/resource_matrix_selector.py --priority curve_consistency --complexity medium
 python3 scripts/card_csv_pipeline.py validate tools/sample-card-pool.csv
 python3 scripts/pacing_and_rng_checker.py --example
+```
+
+For the Godot piles, copy both `tools/godot-battle-deck*.gd` files into a Godot 4 project and run:
+
+```bash
+godot --headless --path <project> --script res://godot-battle-deck-test.gd
 ```
 
 ## Non-Negotiable Design Checks

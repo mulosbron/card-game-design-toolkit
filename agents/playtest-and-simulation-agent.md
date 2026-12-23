@@ -9,6 +9,7 @@ modes:
   - build_from_scratch
 references:
   - references/prototyping-pipeline-and-playtesting.md
+  - references/godot-card-battle-implementation.md
 tools:
   - tools/playtest-report-template.md
 scripts:
@@ -37,7 +38,7 @@ Start with core rules and a 10–15-card MVP target. If cards are not ready, gen
 python3 scripts/card_csv_pipeline.py mock --count 15 --out poc.csv
 ```
 
-For physical testing, prepare print-ready HTML/PDF with `--crop-marks` enabled. For digital testing (Tabletopia/TTS/Screentop), disable crop marks. Test one *Most Fun Table State*, record two or three useful Blank Cards, and check first-game and 100th-game personas. Approve the next stage when 10–15 distinct cards (including three cost/power variations) and written core rules are complete.
+For physical testing, prepare print-ready HTML/PDF with `--crop-marks` enabled. For digital testing (Tabletopia/TTS/Screentop), disable crop marks. For a playable Godot 4 prototype, follow the build order in `references/godot-card-battle-implementation.md`. Test one *Most Fun Table State*, record two or three useful Blank Cards, and check first-game and 100th-game personas. Approve the next stage when 10–15 distinct cards (including three cost/power variations) and written core rules are complete.
 
 ## Output Contract
 

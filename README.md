@@ -1,6 +1,6 @@
 # Card Game Design Toolkit
 
-A complete toolkit for designing new card games and improving existing deckbuilders, roguelikes, trading-card games, and pool-builders. It includes **skills**, **agents**, **tools**, **scripts**, and **references** distilled from 13 industry design resources.
+A complete toolkit for designing new card games and improving existing deckbuilders, roguelikes, trading-card games, and pool-builders. It includes **skills**, **agents**, **tools**, **scripts**, and **references** distilled from 13 industry design resources, plus a Godot 4 implementation guide.
 
 ## Choose a Mode
 
@@ -13,9 +13,9 @@ If the intended mode is unclear, ask before starting. Do not turn an improvement
 
 - `SKILL.md`: Mode selection, end-to-end workflows, specialist routing, and design checks.
 - `agents/`: Six specialist prompts for concept validation, C.A.R.D.S. architecture, card-pool synergy, economy/pacing, card UI/game feel, and playtesting/simulation.
-- `tools/`: A fillable C.A.R.D.S. GDD template, `PoolItem` JSON schema, sample 15-card MVP CSV, iconography glossary template, machine-readable audit rubric (YAML), and playtest report template.
+- `tools/`: A fillable C.A.R.D.S. GDD template, `PoolItem` JSON schema, sample 15-card MVP CSV, iconography glossary template, machine-readable audit rubric (YAML), playtest report template, and a tested Godot 4 battle deck script.
 - `scripts/`: Five CLI tools for analysis, simulation, and generation, using only the Python 3 standard library.
-- `references/`: Eight in-depth reference documents covering principles, example games, anti-patterns, and formulas from 13 YouTube sources.
+- `references/`: Eight in-depth reference documents covering principles, example games, anti-patterns, and formulas from 13 YouTube sources, and Godot 4 card battle implementation.
 
 ## Mode A: Improve an Existing Game
 
@@ -27,6 +27,7 @@ Start with the current rules/GDD, the specific problem, card data, and any playt
 - Economy, draw odds, or pacing: `agents/economy-pacing-and-balance-agent.md`
 - Card readability, copy, or digital feel: `agents/card-ui-ux-and-copy-editor.md`
 - Prototype or playtest issues: `agents/playtest-and-simulation-agent.md`
+- Building or fixing the game in Godot 4: `references/godot-card-battle-implementation.md`
 
 Use measurements when available; return a prioritized improvement plan and a way to verify each change.
 
