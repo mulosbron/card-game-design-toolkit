@@ -56,6 +56,8 @@ Reference repository: `https://github.com/mixandjam/balatro-feel` (Unity + DOTwe
 
 ## Low-Budget Micro-VFX Recipes (60 FPS Reference)
 
+Scale effects by impact: a common card stays quiet so a finisher has room to be loud. Each effect gets one focal point, a short fade, and never covers cost, attack or health numbers. General rules and an audit script are in [vfx-readability](https://github.com/mulosbron/game-experience-engineering-toolkit/blob/main/references/vfx-readability.md).
+
 - **Damage feedback (*UnderMine*):** The character sprite flashes white for **1 frame** + the screen edges glow red for **2 frames**.
 - **Melee hit feel (*Enter the Gungeon* — *Casey*):** The weapon extends for **1 frame**; a bright white circle stays fixed at the contact point for **5 frames**, then breaks apart and disperses over the next **4 frames**.
 - **Atmosphere as compensation (*Cult of the Lamb*):** A strong visual identity, thematic contrast, and impactful music can cover for mechanical flaws to a large extent.

@@ -1,59 +1,96 @@
 # Card Game Design Toolkit
 
-A complete toolkit for designing new card games and improving existing deckbuilders, roguelikes, trading-card games, and pool-builders. It includes **skills**, **agents**, **tools**, **scripts**, and **references** distilled from 13 industry design resources, plus a Godot 4 implementation guide.
+Helps you design a card game or fix one that already exists: deckbuilders, roguelikes, trading card games and pool builders.
 
-## Choose a Mode
+It checks the core loop, synergies, economy, draw odds, pacing and card text, then turns problems into changes you can test. Simulation scripts back the advice with numbers, and a Godot 4 guide covers building the game.
 
-- **Mode A: Improve an Existing Game:** Use when you already have a concept, rules, GDD, prototype, card pool, or playable game. Diagnose the current design, preserve what works, and produce prioritized, testable improvements.
-- **Mode B: Build from Scratch:** Use when starting a new game with no existing design to preserve. Validate the concept first, then build the architecture, initial pool and economy, and MVP prototype plan.
+## Try asking
 
-If the intended mode is unclear, ask before starting. Do not turn an improvement request into a full redesign without the user's approval.
+- "My deckbuilder is fun for ten minutes, then every run feels the same. Find out why."
+- "I have an idea for a roguelike card game about cooking. Test the concept before we design any cards."
+- "Audit this card pool for dead cards, missing synergies and rarity problems."
+- "Can a player reliably draw their key card by turn three with a 12-card deck?"
+- "Build the draw, discard and hand logic for this card game in Godot 4."
 
-## Directory Structure
+## Install
 
-- `SKILL.md`: Mode selection, end-to-end workflows, specialist routing, and design checks.
-- `agents/`: Six specialist prompts for concept validation, C.A.R.D.S. architecture, card-pool synergy, economy/pacing, card UI/game feel, and playtesting/simulation.
-- `tools/`: A fillable C.A.R.D.S. GDD template, `PoolItem` JSON schema, sample 15-card MVP CSV, iconography glossary template, machine-readable audit rubric (YAML), playtest report template, and a tested Godot 4 battle deck script.
-- `scripts/`: Five CLI tools for analysis, simulation, and generation, using only the Python 3 standard library.
-- `references/`: Eight in-depth reference documents covering principles, example games, anti-patterns, and formulas from 13 YouTube sources, and Godot 4 card battle implementation.
+```bash
+git clone https://github.com/mulosbron/card-game-design-toolkit ~/.claude/skills/card-game-design-toolkit
+```
 
-## Mode A: Improve an Existing Game
+This is the Claude Code skills folder. For another agent that reads `SKILL.md`, clone into its skills folder instead. Then describe your task in plain language: [SKILL.md](SKILL.md) picks the mode and the agents.
 
-Start with the current rules/GDD, the specific problem, card data, and any playtest evidence. Route to the relevant agents rather than running every workflow by default:
+## Modes
 
-- Core loop or rule change: `agents/concept-and-core-loop-validator.md`
-- Architecture or state machine: `agents/cards-gdd-architect.md`
-- Card pool, synergy, or rarity: `agents/card-pool-and-synergy-auditor.md`
-- Economy, draw odds, or pacing: `agents/economy-pacing-and-balance-agent.md`
-- Card readability, copy, or digital feel: `agents/card-ui-ux-and-copy-editor.md`
-- Prototype or playtest issues: `agents/playtest-and-simulation-agent.md`
-- Building or fixing the game in Godot 4: `references/godot-card-battle-implementation.md`
+| Mode | Use it when | You get |
+|---|---|---|
+| **A: Improve** | You have rules, a design document, a card pool or a playable game | A ranked list of changes, each with a way to verify it. What works stays. |
+| **B: From scratch** | You have an idea and nothing to preserve | A validated concept, a design document, a card pool, an economy and a 10 to 15 card prototype plan |
 
-Use measurements when available; return a prioritized improvement plan and a way to verify each change.
+## Agents
 
-## Mode B: Build from Scratch
+| Agent | Use it for |
+|---|---|
+| [concept-and-core-loop-validator](agents/concept-and-core-loop-validator.md) | Core loop, concept tests, rule changes |
+| [cards-gdd-architect](agents/cards-gdd-architect.md) | Game architecture, state machine and the C.A.R.D.S. design document |
+| [card-pool-and-synergy-auditor](agents/card-pool-and-synergy-auditor.md) | Card pool, synergies and rarity |
+| [economy-pacing-and-balance-agent](agents/economy-pacing-and-balance-agent.md) | Resources, draw odds and pacing |
+| [card-ui-ux-and-copy-editor](agents/card-ui-ux-and-copy-editor.md) | Card layout, card text and digital feel |
+| [playtest-and-simulation-agent](agents/playtest-and-simulation-agent.md) | Prototypes, playtests and simulations |
 
-Follow the sequence in `SKILL.md`: validate the concept and core loop, create the C.A.R.D.S. GDD, design the pool and economy, define card presentation, then prototype and playtest a 10–15-card MVP.
+## What's inside
 
-## Quick Start: CLI Tools
+| Folder | Contents |
+|---|---|
+| `agents/` | Six specialist prompts |
+| `references/` | Design guides and the Godot 4 implementation guide |
+| `scripts/` | Simulators and card data checks |
+| `tools/` | Design document template, card schema, sample card pool, audit rubric, playtest report, tested Godot deck script |
 
-All scripts run directly with the Python 3.8+ standard library:
+## References
+
+| Topic | Guides |
+|---|---|
+| Design | [cards-framework-and-core-loop](references/cards-framework-and-core-loop.md), [innovative-mechanics-and-hybrids](references/innovative-mechanics-and-hybrids.md) |
+| Cards | [card-pool-synergy-and-rarity](references/card-pool-synergy-and-rarity.md), [card-ui-ux-and-game-feel](references/card-ui-ux-and-game-feel.md) |
+| Balance | [resource-systems-and-economy](references/resource-systems-and-economy.md), [roguelike-pacing-and-progression](references/roguelike-pacing-and-progression.md) |
+| Build and test | [prototyping-pipeline-and-playtesting](references/prototyping-pipeline-and-playtesting.md), [godot-card-battle-implementation](references/godot-card-battle-implementation.md) |
+
+## Scripts
+
+Run from the toolkit folder. The samples work as they are.
 
 ```bash
 # Audit the sample 15-card pool for identity, synergy, rarity, and readability
-python3 scripts/card_pool_auditor.py tools/sample-card-pool.csv
+python scripts/card_pool_auditor.py tools/sample-card-pool.csv
 
 # Simulate deck churn, discarding vs. retaining cards, and draw odds
-python3 scripts/deck_churn_sim.py --deck-size 12 --hand-size 5 --target-copies 2 --turns 5 --curses 2
+python scripts/deck_churn_sim.py --deck-size 12 --hand-size 5 --target-copies 2 --turns 5 --curses 2
 
 # Choose the best fit from six resource systems based on the desired tension
-python3 scripts/resource_matrix_selector.py --priority curve_consistency --complexity medium
+python scripts/resource_matrix_selector.py --priority curve_consistency --complexity medium
 
 # Validate card data, extract iconography, and generate a preview
-python3 scripts/card_csv_pipeline.py validate tools/sample-card-pool.csv
-python3 scripts/card_csv_pipeline.py iconography tools/sample-card-pool.csv
-python3 scripts/card_csv_pipeline.py export-html tools/sample-card-pool.csv --out preview_pnp.html --crop-marks
+python scripts/card_csv_pipeline.py validate tools/sample-card-pool.csv
+python scripts/card_csv_pipeline.py iconography tools/sample-card-pool.csv
+python scripts/card_csv_pipeline.py export-html tools/sample-card-pool.csv --out preview_pnp.html --crop-marks
 
 # Check roguelike pacing, RNG range, special-room count, and deck-weight pacing
-python3 scripts/pacing_and_rng_checker.py --example
+python scripts/pacing_and_rng_checker.py --example
 ```
+
+## Requirements
+
+- Python 3.8 or newer, standard library only.
+- Godot 4 only for the battle deck script.
+
+## Limits
+
+- Simulations show odds and pacing. They cannot tell you whether the game is fun, so playtest.
+- The design method condenses 13 industry talks and videos. Treat its rules as strong defaults, not laws.
+
+## Related toolkits
+
+- [gamification-toolkit](https://github.com/mulosbron/gamification-toolkit): educational games and gamified learning
+- [game-experience-engineering-toolkit](https://github.com/mulosbron/game-experience-engineering-toolkit): game feel, visuals, animation, audio and performance
+- [game-asset-engineering-toolkit](https://github.com/mulosbron/game-asset-engineering-toolkit): pixel art, sprites and 3D game assets
