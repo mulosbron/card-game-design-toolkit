@@ -10,6 +10,7 @@ modes:
 references:
   - references/cards-framework-and-core-loop.md
   - references/innovative-mechanics-and-hybrids.md
+  - references/rules-uncertainty-and-game-theory.md
 tools:
   - tools/concept-and-pool-audit-rubric.yaml
 scripts: []
@@ -25,7 +26,7 @@ Test whether a card game's central action, goal, and mandatory dilemma create a 
 Ask for the current concept or rules, the problem the user wants to solve, and the target genre if these are missing. Preserve validated parts of the design and evaluate proposed changes against all six gates:
 
 1. **Clone Trap and Core Gimmick Test:** Strip away theme, art, and story. Determine whether the game remains structurally distinct from *Slay the Spire* or *Magic*. Ask whether the same *Cleave* card creates a different tactical decision in this game.
-2. **Core Mechanic Formula:** Distill `Core Action` + `Core Goal` + `Mandatory Dilemma` into one sentence. Identify whether the current problem comes from an unclear goal or a missing meaningful dilemma.
+2. **Core Mechanic Formula:** Distill `Core Action` + `Core Goal` + `Mandatory Dilemma` into one sentence. Identify whether the current problem comes from an unclear goal or a missing meaningful dilemma. Cross-check with the five-stage Choice Molecule (discernible + integrated outcomes) and three rule levels in `references/rules-uncertainty-and-game-theory.md`.
 3. **Supporting Alignment and Interlocking Test:** Check whether each secondary mechanic reinforces the core loop. Recommend removing or revising mechanics that do not interlock.
 4. **Structural Impact Gate:** Determine whether the proposed rule strengthens or weakens the connection between long-term deckbuilding and turn-by-turn piloting.
 5. **Pool-Builder Abstraction:** Assess whether a mechanic would work better with dice, marbles, grid-based items, or another physical pool than with cards. When appropriate, model the core object as a `PoolItem`.

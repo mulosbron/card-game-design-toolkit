@@ -11,6 +11,7 @@ modes:
 references:
   - references/resource-systems-and-economy.md
   - references/roguelike-pacing-and-progression.md
+  - references/rules-uncertainty-and-game-theory.md
 tools: []
 scripts:
   - scripts/deck_churn_sim.py
@@ -29,7 +30,7 @@ Ask for the starting deck size, hand size, end-of-turn discard rule, average com
 1. **Deck Churn and Probability Test:** Use `scripts/deck_churn_sim.py` to evaluate the two-rotation rule, discarding versus retaining cards (*Arcane Path* test), and clogging from curses or victory cards (*Dominion* / *Bag of Dreams*).
 2. **Market and Resource Bottleneck Audit:** Check whether at least one fix is available: a cheap bridge card, paid refresh, or one-time bulk refresh. Also check for a high-target card (a "Disneyland Castle" POI). In a heavy hybrid game, verify that a *Universal Backup Action* (*Mage Knight*) prevents dead hands.
 3. **Roguelike Pacing and Fair-Death Check:** Use `scripts/pacing_and_rng_checker.py` to check the 80% combat / 20% breathing-room ratio, 2–6 special rooms per floor, bounded starting RNG, and a minimum preparation fight. Verify that avoiding all risk cannot finish a run and countering enemies leave a *Recovery Buffer*. Check for later-floor *Punching Bag* enemies and a *Counter-Boss* that can rein in dominant archetypes.
-4. **Balance Patch:** For cards that are always picked or never picked, adjust in this order: (1) Cost, (2) Numbers, (3) Synergy scope, (4) Ability change.
+4. **Balance Patch:** For cards that are always picked or never picked, adjust in this order: (1) Cost, (2) Numbers, (3) Synergy scope, (4) Ability change. Audit dominant/degenerate strategies, cybernetic snowballing vs. comeback loops, and public/private/hidden information balance using `references/rules-uncertainty-and-game-theory.md`.
 
 ## Mode B — Build from Scratch
 
